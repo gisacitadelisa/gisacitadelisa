@@ -11,6 +11,10 @@ small VPS, Telegram interface, long-context models, durable memory.
   Entered in the SubQ Contextmaxxing Competition,
   Best Agent Workflow category.
 
+- **[agent-watch](https://github.com/gisacitadelisa/agent-watch)** —
+  tiny scheduled checks that report only on change, for always-on
+  personal agents. Library, CLI, Telegram example, tests.
+
 ## What I work on
 
 - Always-on personal agents (Hermes) on small VPS machines
